@@ -123,7 +123,7 @@ const story={
 
 if(!project){
   document.title='Project not found | Schmutz Studio';
-  root.innerHTML='<section class="case-not-found"><p class="portfolio-eyebrow">PROJECT NOT FOUND</p><h1>Let’s get you<br><em>back to the work.</em></h1><a class="portfolio-button" href="index.html#projects">Browse all projects</a></section>';
+  root.innerHTML='<section class="case-not-found"><p class="portfolio-eyebrow">PROJECT NOT FOUND</p><h1>Let’s get you<br><em>back to the work.</em></h1><a class="portfolio-button" href="/#projects">Browse all projects</a></section>';
 }else{
   const content=story[project.id]||{lede:project.purpose,challengeTitle:'The challenge',approachTitle:'The approach',outcomeTitle:'The result',challenge:project.problem,approach:project.approach,outcome:project.output};
   const index=projects.indexOf(project);
@@ -136,7 +136,7 @@ if(!project){
   const shot=visual.src;
   root.innerHTML=`
     <section class="case-study-hero">
-      <div class="case-study-breadcrumb"><a href="index.html#projects">Selected work</a><span>${escapeHtml(project.label)}</span></div>
+      <div class="case-study-breadcrumb"><a href="/#projects">Selected work</a><span>${escapeHtml(project.label)}</span></div>
       <p class="portfolio-eyebrow">${escapeHtml(project.kind)} · SCHMUTZ STUDIO</p>
       <h1>${escapeHtml(project.name)}</h1>
       <p class="case-study-deck">${escapeHtml(content.brandLine)}</p>
@@ -150,6 +150,6 @@ if(!project){
     <section class="case-study-outcome"><div><p class="case-chapter-label">03 · THE OUTCOME</p><h2>${escapeHtml(content.outcomeTitle)}</h2></div><p>${escapeHtml(content.outcome)}</p></section>
     <section class="case-study-credits"><div><span>PROJECT TYPE</span><p>${escapeHtml(project.kind)}</p></div><div><span>STATUS</span><p>${escapeHtml(project.label)}</p></div><div><span>COLLABORATION</span><p>${escapeHtml(content.collaboration||project.collaboration)}</p></div><div><span>STUDIO</span><p>Schmutz Studio</p></div></section>
     <section class="case-study-live">${project.url?`<a href="${project.url}" target="_blank" rel="noopener noreferrer">Visit ${escapeHtml(project.name)}</a>`:`<span>${escapeHtml(project.name)} website in progress</span>`}</section>
-    <nav class="case-study-pagination" aria-label="Other case studies"><a href="case-study.html?project=${encodeURIComponent(previous.id)}"><span>PREVIOUS PROJECT</span><strong>${escapeHtml(previous.name)}</strong></a><a href="case-study.html?project=${encodeURIComponent(next.id)}"><span>NEXT PROJECT</span><strong>${escapeHtml(next.name)}</strong></a></nav>
-    <section class="case-study-close"><p class="portfolio-eyebrow">${escapeHtml(content.closeLabel)}</p><h2>${escapeHtml(content.closeTitle)}</h2><p class="case-study-close-copy">${escapeHtml(content.closeCopy)}</p><a class="portfolio-button" href="contact.html">Start a website project</a></section>`;
+    <nav class="case-study-pagination" aria-label="Other case studies"><a href="/case-study/?project=${encodeURIComponent(previous.id)}"><span>PREVIOUS PROJECT</span><strong>${escapeHtml(previous.name)}</strong></a><a href="/case-study/?project=${encodeURIComponent(next.id)}"><span>NEXT PROJECT</span><strong>${escapeHtml(next.name)}</strong></a></nav>
+    <section class="case-study-close"><p class="portfolio-eyebrow">${escapeHtml(content.closeLabel)}</p><h2>${escapeHtml(content.closeTitle)}</h2><p class="case-study-close-copy">${escapeHtml(content.closeCopy)}</p><a class="portfolio-button" href="/contact/">Start a website project</a></section>`;
 }
