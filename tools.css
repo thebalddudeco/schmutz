@@ -29,6 +29,9 @@ input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="
 .scout-spotlight-copy li:before{content:"";position:absolute;left:0;top:.48em;width:6px;height:6px;background:var(--orange);border-radius:50%}
 .scout-spotlight-cta{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 20px;background:var(--orange);color:var(--ink);font-size:11px;text-decoration:none}
 .scout-spotlight-cta:hover{background:var(--ink);color:var(--paper)}
+.scout-spotlight-actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.scout-spotlight-cta--secondary{background:transparent;color:var(--ink);border:1px solid currentColor}
+.scout-spotlight-cta--secondary:hover{background:var(--ink);color:var(--paper)}
 .featured-tools-note{max-width:310px;color:var(--muted);font-size:12px;line-height:1.7;padding-top:40px}
 .tools-page .featured-tools-grid{display:flex;gap:16px;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scrollbar-color:var(--orange) #141413;scrollbar-width:thin;padding:2px 1px 16px}
 .tools-page .featured-tool{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(250px,.85fr);gap:0;align-items:stretch;flex:0 0 min(720px,76vw);scroll-snap-align:start}
