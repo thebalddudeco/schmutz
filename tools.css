@@ -80,3 +80,13 @@ input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="
 /* Remove the divider rules framing the featured-tool label. */
 .tools-page .tools-hero,.tools-page .scout-spotlight,.tools-page .scout-spotlight-top{border-bottom:0}
 
+
+/* Keep the shared tool close control pinned while the tool content scrolls. */
+#tool-dialog{position:fixed;overflow:visible;padding:0!important;max-height:none!important;box-sizing:border-box}
+.tool-dialog-scroll{max-height:min(90dvh,900px);overflow:auto;overscroll-behavior:contain;box-sizing:border-box;padding:28px;border-radius:inherit;scrollbar-width:thin;scrollbar-color:#b8afa2 transparent}
+.tool-dialog-scroll::-webkit-scrollbar{width:9px}
+.tool-dialog-scroll::-webkit-scrollbar-thumb{background:#b8afa2;border:3px solid #f1ede5;border-radius:9px}
+#close-tool{position:absolute;top:-10px;right:-10px;z-index:50;width:44px;height:44px;min-height:44px;padding:0;display:grid;place-items:center;border:2px solid #141413;border-radius:50%;background:#fa633a;color:#141413;font:600 24px/1 Arial,sans-serif;box-shadow:0 3px 12px #14141340;cursor:pointer}
+#close-tool:hover{background:#f1ede5;color:#141413}
+#close-tool:focus-visible{outline:3px solid #fa633a;outline-offset:3px}
+@media(max-width:750px){.tool-dialog-scroll{max-height:94dvh;padding:22px}#close-tool{width:42px;height:42px;min-height:42px;top:-10px;right:-10px}}
