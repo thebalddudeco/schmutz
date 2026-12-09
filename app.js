@@ -5,7 +5,7 @@ const dialog = document.querySelector('#product-dialog');
 let products = [], category = 'all';
 const validImage = value => typeof value === 'string' && (/^assets\/[a-z0-9._/-]+$/i.test(value) || /^data:image\/(png|jpeg|webp|gif);base64,[a-z0-9+/=]+$/i.test(value));
 function el(tag, className, text) { const node = document.createElement(tag); if (className) node.className = className; if (text !== undefined) node.textContent = text; return node; }
-function addMarketplaceLogo(link, marketplace) { const img = el('img'); img.src = `/brand/partner%20logos/${marketplace}_logo.svg`; img.alt = ''; link.append(img); }
+function addMarketplaceLogo(link, marketplace, label) { const img = el('img'); img.src = `/brand/partner%20logos/${marketplace}_logo.svg`; img.alt = ''; const text = el('span', 'marketplace-button-label', label); link.append(img, text); }
 function openProduct(p) {
   const content = document.querySelector('#dialog-content'); content.replaceChildren();
   const layout = el('div','dialog-grid'); const img = el('img'); img.src = validImage(p.image) ? p.image : 'assets/favicon.svg'; img.alt = p.name + ' design preview';
@@ -28,7 +28,7 @@ function openProduct(p) {
       for (const { label, url } of links) {
         const link = el('a', label === 'Gumroad' ? 'button marketplace-logo-button marketplace-logo-button--gumroad' : 'button', label === 'Gumroad' ? '' : `Buy on ${label}`);
         link.setAttribute('aria-label', `Buy ${p.name}, ${title}, on ${label}`);
-        if (label === 'Gumroad') addMarketplaceLogo(link, 'Gumroad');
+        if (label === 'Gumroad') addMarketplaceLogo(link, 'Gumroad', 'Buy on Gumroad');
         link.href = url; link.target = '_blank'; link.rel = 'noopener noreferrer'; actions.append(link);
       }
       option.append(actions);
@@ -47,7 +47,7 @@ function render() {
     const card = el('article','product'), button = el('button','product-open');button.setAttribute('aria-label',`Preview ${p.name}`);
     const art = el('div','art-wrap'), img = el('img');img.src=validImage(p.image)?p.image:'assets/favicon.svg';img.alt=p.name+' template artwork';img.loading='lazy';img.width=900;img.height=650;
     art.append(img);if(p.sample) art.append(el('span','sample','SAMPLE CONCEPT'));
-    const info=el('div','product-info'), title=el('div');title.append(el('h3','',p.name),el('p','',`${p.category} / ${p.format}`));info.append(title,el('span','price',p.sample?'COMING SOON':(p.price || p.personalPrice || 'VIEW ON ETSY')));button.append(art,info);button.addEventListener('click',()=>openProduct(p));card.append(button);if(!p.sample){const actions=el('div','product-purchase-links');for(const {label,url} of productLinks(p)){const buy=el('a',label==='Gumroad'?'product-buy marketplace-logo-button marketplace-logo-button--gumroad':'product-buy',label==='Gumroad'?'':`Buy on ${label}`);buy.href=url;buy.target='_blank';buy.rel='noopener noreferrer';buy.setAttribute('aria-label',`Buy ${p.name} on ${label}`);if(label==='Gumroad')addMarketplaceLogo(buy,'Gumroad');actions.append(buy);}card.append(actions);}grid.append(card);
+    const info=el('div','product-info'), title=el('div');title.append(el('h3','',p.name),el('p','',`${p.category} / ${p.format}`));info.append(title,el('span','price',p.sample?'COMING SOON':(p.price || p.personalPrice || 'VIEW ON ETSY')));button.append(art,info);button.addEventListener('click',()=>openProduct(p));card.append(button);if(!p.sample){const actions=el('div','product-purchase-links');for(const {label,url} of productLinks(p)){const buy=el('a',label==='Gumroad'?'product-buy marketplace-logo-button marketplace-logo-button--gumroad':'product-buy',label==='Gumroad'?'':`Buy on ${label}`);buy.href=url;buy.target='_blank';buy.rel='noopener noreferrer';buy.setAttribute('aria-label',`Buy ${p.name} on ${label}`);if(label==='Gumroad')addMarketplaceLogo(buy,'Gumroad','Buy on Gumroad');actions.append(buy);}card.append(actions);}grid.append(card);
   });
   document.querySelector('#empty').hidden = visible.length > 0;
   document.querySelector('#results-status').textContent=`${visible.length} templates shown`;

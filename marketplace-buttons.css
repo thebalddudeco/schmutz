@@ -10,3 +10,5 @@ a.marketplace-logo-button--whop img{width:68px;height:35px}
 .purchase-links .marketplace-logo-button{margin:0}
 .access-gate__buy{align-items:center}
 .access-gate__buy-label{color:#141413;font-size:13px;line-height:1.4;font-weight:600}
+a.marketplace-logo-button{gap:10px}
+.marketplace-button-label{display:inline-block;color:#141413;font-size:11px;font-weight:650;line-height:1.2;white-space:nowrap}
