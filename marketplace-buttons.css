@@ -8,3 +8,5 @@ a.marketplace-logo-button--whop img{width:68px;height:35px}
 .scout-spotlight-actions a.marketplace-logo-button{min-width:76px;min-height:52px;padding:8px 15px}
 .product-purchase-links .marketplace-logo-button{margin-top:10px;padding:6px 12px}
 .purchase-links .marketplace-logo-button{margin:0}
+.access-gate__buy{align-items:center}
+.access-gate__buy-label{color:#141413;font-size:13px;line-height:1.4;font-weight:600}
