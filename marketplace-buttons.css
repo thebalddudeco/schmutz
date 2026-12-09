@@ -1,0 +1,10 @@
+/* Shared, logo-only checkout buttons for external marketplaces. */
+a.marketplace-logo-button{box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;min-width:72px;min-height:50px;padding:7px 14px;border:1px solid rgba(20,20,19,.18);border-radius:var(--control-radius,3px);background:#f1ede5;color:#141413;text-decoration:none;line-height:1;transition:background-color .18s ease,transform .18s ease,border-color .18s ease}
+a.marketplace-logo-button:hover{background:#fff;transform:translateY(-1px);border-color:rgba(20,20,19,.42)}
+a.marketplace-logo-button:focus-visible{outline:3px solid #fa633a;outline-offset:3px}
+a.marketplace-logo-button img{display:block;width:auto;height:34px;max-width:92px;object-fit:contain}
+a.marketplace-logo-button--gumroad img{width:34px;height:34px}
+a.marketplace-logo-button--whop img{width:68px;height:35px}
+.scout-spotlight-actions a.marketplace-logo-button{min-width:76px;min-height:52px;padding:8px 15px}
+.product-purchase-links .marketplace-logo-button{margin-top:10px;padding:6px 12px}
+.purchase-links .marketplace-logo-button{margin:0}
