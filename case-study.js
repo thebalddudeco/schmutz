@@ -17,7 +17,7 @@ const story={
     guidingIdea:'The difference is in the joinery: each corner is cut to fit the timber on site.',
     brandNoteLabel:'THE BRAUN LOG HOMES DIFFERENCE',
     brandNoteTitle:'Hand-cut to fit the timber.',
-    brandNote:'Braun Log Homes' dovetail notch is more than a detail to admire: it locks adjoining walls together as the logs settle. We gave this method its own explanation and close-up imagery, so “built by hand” is visible in the way Braun actually builds.',
+    brandNote:'Braun Log Homes\' dovetail notch is more than a detail to admire: it locks adjoining walls together as the logs settle. We gave this method its own explanation and close-up imagery, so “built by hand” is visible in the way Braun actually builds.',
     outcome:'Braun Log Homes’ live website brings custom construction, remodeling, restoration, and maintenance together with finished homes and the people behind the practice. The story moves from the company’s promise to the joinery that proves it, then out to work across Montana and Alaska.',
     collaboration:'Website design and development shaped around Braun Log Homes’ hand-cut craft, full service offering, and project archive.',
     closeLabel:'MADE FOR THE LONG VIEW',
