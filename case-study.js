@@ -1,63 +1,123 @@
-import {projects,projectVisuals} from './portfolio.js';
+import {projects,projectVisuals} from './portfolio.js?v=brand-stories-20261209-1';
 
 const root=document.querySelector('#case-study-content');
 const projectId=new URLSearchParams(location.search).get('project');
 const project=projects.find(item=>item.id===projectId);
 const escapeHtml=value=>String(value).replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
 const story={
-  'bald-dude':{
-    lede:'A photography practice with a broad and varied archive needed a clear way for visitors to find the work that mattered to them, understand the services, and take the next step.',
-    challengeTitle:'A deep archive, made easier to enter.',
-    approachTitle:'Let the images lead, then add context.',
-    outcomeTitle:'A portfolio with room to grow.',
-    challenge:'The site needed to serve different interests without turning the portfolio into an undifferentiated wall of photographs. Visitors needed an intuitive way to browse, understand the projects, and reach out.',
-    approach:'The work was organized into five category-led galleries, with project stories and service inquiry cards. Editorial page structure gives the photographs space while adding context that helps connect each body of work to the photographer’s point of view.',
-    outcome:'The production portfolio brings 720 gallery frames across five categories together with project case studies, service inquiries, and a playlist archive.'
+  'braun-log-homes':{
+    lede:'Since 1984, Braun Log Homes has built custom log homes in Livingston, Montana, with a promise grounded in old-world craft: “Built by hand. Made to last.”',
+    caseGoal:'The website explains Braun Log Homes’ hand-built approach, custom construction services, and the craft behind its projects.',
+    brandLine:'Old-world log craft for homes that feel rooted, considered, and entirely your own.',
+    challengeTitle:'Make Braun’s craft clear before the first conversation.',
+    approachTitle:'Explain the craft, then show it at work.',
+    outcomeTitle:'A website that makes Braun’s craft legible.',
+    challenge:'For a prospective homeowner, the difference between a Braun home and a kit home lives in construction details that can be hard to explain at a glance. Braun’s website needed to show why hand-cut joinery matters, explain the full range of work, and give each home’s setting room to speak.',
+    approach:'We shaped the story from materials to method to finished work: how Braun began, how the dovetail notch locks the walls as logs settle, what Braun builds and restores, and where the projects stand. A close view of the joinery sits beside a plain-language explanation; selected homes show work from Montana to remote Alaska; the story of Steve and Karen Braun brings the people behind the craft into view; and a direct inquiry gives prospective homeowners a clear way to discuss a build with Braun.',
+    guidingIdea:'The difference is in the joinery: each corner is cut to fit the timber on site.',
+    brandNoteLabel:'THE BRAUN LOG HOMES DIFFERENCE',
+    brandNoteTitle:'Hand-cut to fit the timber.',
+    brandNote:'Braun’s dovetail notch is more than a detail to admire: it locks adjoining walls together as the logs settle. We gave this method its own explanation and close-up imagery, so “built by hand” is visible in the way Braun actually builds.',
+    outcome:'Braun Log Homes’ live website brings custom construction, remodeling, restoration, and maintenance together with finished homes and the people behind the practice. The story moves from the company’s promise to the joinery that proves it, then out to work across Montana and Alaska.',
+    collaboration:'Website design and development shaped around Braun Log Homes’ hand-cut craft, full service offering, and project archive.',
+    closeLabel:'MADE FOR THE LONG VIEW',
+    closeTitle:'A home built to follow the timber.',
+    closeCopy:'Braun Log Homes builds around the character of each log. A thoughtful website can make the defining quality of another business just as clear.'
   },
   'after-hours':{
-    lede:'An event photo and film studio needed a public home that could show the energy and range of its coverage while making its services and inquiry path easy to understand.',
-    challengeTitle:'Make a wide range of event work easy to explore.',
-    approachTitle:'Bring services, stories, stills, and films together.',
-    outcomeTitle:'A studio presence built around the work.',
-    challenge:'The variety and pace of event coverage can be difficult to convey through a list of services alone. Prospective clients needed to see the work, understand what the studio offers, and know how to start a conversation.',
-    approach:'The website connects service information with project stories, image galleries, and short films. A direct inquiry route provides a clear next step after visitors have explored the studio’s work.',
-    outcome:'A public studio website with service information, visual galleries, project stories, films, and an inquiry route, bringing the team’s services and event work into one coherent presence.'
+    lede:'After Hours Photo is a New York City event photography and video agency working with brands, communities, and hosts. Its promise is to give a gathering a life beyond the occasion.',
+    caseGoal:'The website helps brands, communities, and hosts understand how After Hours Photo captures the people and feeling of an occasion.',
+    brandLine:'An eye for people. A lasting impression of being there.',
+    challengeTitle:'Show what makes each occasion worth remembering.',
+    approachTitle:'Make the whole occasion visible.',
+    outcomeTitle:'A photo and film presence with a point of view.',
+    challenge:'After Hours Photo covers very different rooms: brand experiences, community gatherings, galas, receptions, culture and nightlife, and private occasions. A generic event-vendor site would flatten those settings into one list. Visitors need to see the people, atmosphere, and details that make each gathering distinct, while understanding how photography and video work together.',
+    approach:'We opened with After Hours’ own event film, then introduced its personal approach before separating the offer into photography, event video, and photo plus video. Selected project stories let each occasion keep its character; the agency page names the kinds of gatherings the team covers; and the contact path follows the work rather than interrupting it. The copy focuses on candid observations, expressive portraits, and the details that give a room its character.',
+    guidingIdea:'The best photographs tell you something about the people in them—and what it felt like to be in the room.',
+    brandNoteLabel:'THE AFTER HOURS POINT OF VIEW',
+    brandNoteTitle:'People first. Occasion intact.',
+    brandNote:'After Hours Photo describes its work as a personal approach to being there. We carried that through the site by letting real gatherings lead, then explaining how the agency’s photography, event video, and combined coverage preserve the character of each occasion.',
+    outcome:'After Hours Photo’s live website connects its event films and project stories to a clear service offer. Brands, communities, and hosts can see the range of occasions the agency covers and understand what a photo, video, or combined assignment can include.',
+    collaboration:'A collaborative website project built around After Hours Photo’s agency offer, selected occasions, photography, and event films.',
+    closeLabel:'FOR THE MOMENTS YOU’LL WANT TO RETURN TO',
+    closeTitle:'A lasting impression of being there.',
+    closeCopy:'After Hours Photo gives gatherings a life beyond the room through candid photographs and event films. We can help another business make its own value just as clear online.'
   },
-  'braun-log-homes':{
-    lede:'A custom home builder’s website needed to reflect a business whose work spans the seasons and keep the homes themselves at the center of the experience.',
-    challengeTitle:'Keep the experience relevant throughout the year.',
-    approachTitle:'A seasonal view of the homes and the work.',
-    outcomeTitle:'Four seasonal views, one portfolio-led site.',
-    challenge:'A seasonal business needs a web presence that still feels current when the season changes, while its completed homes and project imagery remain the focus.',
-    approach:'The landing experience pairs a hero film with a featured project image, selected work, and a project carousel. Four seasonal views let the site reflect the time of year, and a direct email action makes it easy to reach the builder.',
-    outcome:'A static production site with four seasonal views and a portfolio-led presentation of the homes.'
+  'bald-dude':{
+    lede:'The Bald Dude Co. creates photography and short films for brands, products, and live experiences. Its work is built around a point of view, not a stack of interchangeable deliverables.',
+    caseGoal:'The website presents The Bald Dude Co.’s photography and short films for products, campaigns, brand events, and live experiences.',
+    brandLine:'Brand events & activations. Projects with a point of view.',
+    challengeTitle:'Turn a range of brand work into one clear offer.',
+    approachTitle:'Start with the project a brand needs to make.',
+    outcomeTitle:'A project-led home for brand photography and film.',
+    challenge:'A brand looking for content may need fresh product imagery, a connected campaign library, a stronger creative plan, or coverage of a live activation. When those needs are shown as unrelated samples, The Bald Dude Co.’s mix of photography and film can be hard to understand as one service.',
+    approach:'We organized The Bald Dude Co.’s website around selected brand projects, with dedicated case pages for the work. A short content-challenge selector helps potential partners recognize whether they need fresh imagery, more consistent visuals, a stronger brief, or coverage of an upcoming activation. Selected clients and a direct inquiry route add context around the product, campaign, and live-experience work.',
+    guidingIdea:'Photography and short films for the brands, products, and live experiences people want to remember.',
+    brandNoteLabel:'THE BALD DUDE CO. POSITIONING',
+    brandNoteTitle:'Brand work, shown as brand work.',
+    brandNote:'The Bald Dude Co. is positioned for brand photography, short films, and activations. We made that offer the organizing idea of the site: project stories show the work in context, while the challenge selector gives visitors language for the content problem they are trying to solve.',
+    outcome:'The Bald Dude Co.’s live website now presents brand events, activations, product photography, and short films within one project-led experience. Its case studies, content-need prompts, and client roster help a brand understand both the creative range and how to start a project.',
+    collaboration:'An owner-led brand and portfolio website focused on photography and short films for products and live experiences.',
+    closeLabel:'THE NEXT BRAND STORY',
+    closeTitle:'Work with a point of view.',
+    closeCopy:'The Bald Dude Co. helps brands make products and live experiences memorable through photography and film. We build websites that make a business’s own point of view just as easy to recognize.'
   },
   'ged-prep':{
-    lede:'GED learners needed one browser-based place to practice across subjects, understand their progress, and decide what to study next.',
-    challengeTitle:'Turn a broad exam into a usable study path.',
-    approachTitle:'Build the study tools into one workspace.',
-    outcomeTitle:'Practice, planning, and progress in one place.',
-    challenge:'GED preparation covers multiple subjects and types of practice. Learners needed a structured workspace that could make those options easier to navigate and keep their activity together.',
-    approach:'The platform brings subject practice, diagnostics, practice exams, essay tools, progress tracking, and study plans into one browser-based experience. Progress is saved in the current browser on the device.',
-    outcome:'A hosted static study app with a membership gate and a broad set of learning and progress features.'
+    lede:'GED Prep Hub is Schmutz’s browser-based study product for adult learners preparing across Math, Reasoning Through Language Arts, Science, and Social Studies.',
+    caseGoal:'GED Prep Hub gives adult learners a focused way to prepare across GED subjects, understand progress, and choose a useful next step.',
+    brandLine:'A focused study workspace for steadier confidence and exam readiness.',
+    challengeTitle:'Connect four subjects to a useful next step.',
+    approachTitle:'Keep practice, readiness, and planning together.',
+    outcomeTitle:'One study hub for the whole preparation path.',
+    challenge:'GED Prep Hub has to support more than question practice. Learners need to see where to begin, recognize weak areas, rehearse under exam conditions, and decide what to work on next without losing the thread across four subject areas.',
+    approach:'We built GED Prep Hub around a dashboard that brings readiness, recent activity, scores, and recommended next steps into view. Diagnostic Center, four subject workspaces, Essay Lab, Practice Exams, Progress Tracker, and Study Plan keep the preparation path in one product. The browser-based app saves study activity on the learner’s device, so the workspace can pick up where that learner left off.',
+    guidingIdea:'A study hub should help a learner move from “What should I do?” to a clear next session.',
+    brandNoteLabel:'THE GED PREP HUB PROMISE',
+    brandNoteTitle:'A steadier route to readiness.',
+    brandNote:'GED Prep Hub is designed for adult learners who need structure without losing sight of the exam. Its dashboard connects diagnostics, subject practice, essay work, timed exams, and study planning so the product feels like one guided workspace rather than a pile of separate materials.',
+    outcome:'GED Prep Hub is a hosted study app with a purchase gate and a connected set of diagnostic, practice, essay, exam, progress, and planning tools. The product keeps learning activity in the same browser, with the goal of making exam preparation easier to organize from session to session.',
+    collaboration:'An independent Schmutz product. The course structure and learner workflow were developed together as one educational experience.',
+    closeLabel:'PREPARATION, WITH A PLAN',
+    closeTitle:'A clear next step changes the study session.',
+    closeCopy:'GED Prep Hub brings subject practice and readiness tools together for adult learners. We can give another useful product the same kind of clear, purpose-built website.'
   },
   activeshot:{
-    lede:'Photographers often need a fast, practical reference while on location, including in places where connectivity is limited.',
-    challengeTitle:'Make useful guidance work in the field.',
-    approachTitle:'A touch-friendly tool for phones and tablets.',
-    outcomeTitle:'A reference that stays close at hand.',
-    challenge:'A desktop-oriented site or a tool that depends on a reliable connection is not always useful in the moment a photographer needs a quick answer.',
-    approach:'The field guide was designed for touch use on phones and tablets, with offline-capable behavior and local on-device storage.',
-    outcome:'A public photography field-guide app that keeps its working data on the user’s device.'
+    lede:'ActiveShot is a photography field guide built around a working photographer’s first question: “What are you shooting?”',
+    caseGoal:'The field guide helps photographers choose assignment-specific guidance, prepare for a shoot, and keep active work close at hand.',
+    brandLine:'Pick a guide and walk into the shoot ready.',
+    challengeTitle:'Make the right field guide quick to reach.',
+    approachTitle:'Organize the tool around the assignment.',
+    outcomeTitle:'A field kit that stays close at hand.',
+    challenge:'Street, editorial, wedding, and portrait assignments call for different preparation. On location, a photographer needs a useful prompt quickly, and the guide still has to work where connectivity is unreliable.',
+    approach:'We designed ActiveShot as a touch-first web app for phones and tablets. Photographers begin with Street, Editorial, Wedding, or Custom / Portrait, then keep assignments in Active Shoots. The app supports offline-capable use, saves working data on the device, and includes a backup action so the field kit is practical between shoots as well as during them.',
+    guidingIdea:'What are you shooting? Choose the guide that fits the assignment in front of you.',
+    brandNoteLabel:'THE ACTIVESHOT FIELD KIT',
+    brandNoteTitle:'Start with the kind of shoot.',
+    brandNote:'The field-kit idea is built into ActiveShot’s first screen: choose a guide by assignment, start an active shoot, and return to the work already underway. That makes the product’s name and purpose clear before a photographer has to search through a manual.',
+    outcome:'ActiveShot is a public photography field-guide app with four assignment-based guides, active-shoot tracking, install support, offline-capable behavior, and on-device storage. Its working tools stay with the photographer in the field.',
+    collaboration:'An independent product build shaped around real photography assignments and use on location.',
+    closeLabel:'READY WHEN THE SHOOT STARTS',
+    closeTitle:'The right tool belongs in the field.',
+    closeCopy:'ActiveShot puts assignment-specific guidance within reach on location. We build digital products and websites around the moment their users need them.'
   },
   saybuddo:{
-    lede:'A tutoring service concept needed a clear, welcoming way to explain one-to-one English lessons, learner levels, and available packages.',
-    challengeTitle:'Make the offer approachable and easy to understand.',
-    approachTitle:'A friendly one-page introduction to lessons.',
-    outcomeTitle:'A concept in progress.',
-    challenge:'Prospective learners needed to understand what lessons involve and which level or package might fit, without facing an intimidating or overly complex presentation.',
-    approach:'The responsive one-page site uses a friendly character, lesson explanations, learner levels, and package sections to introduce the service.',
-    outcome:'A local website draft. Purchase links and starter copy still need finalization, so the project remains clearly labeled as in progress.'
+    lede:'SayBuddo offers playful, one-to-one English lessons for learners of every age, shaped around their level, interests, and goals.',
+    caseGoal:'SayBuddo’s website introduces its tutor-led English lessons, learner levels, and packages in a welcoming way.',
+    brandLine:'Find the words for what you want to say.',
+    challengeTitle:'Make personal English lessons feel inviting.',
+    approachTitle:'Let learners see how the lessons fit them.',
+    outcomeTitle:'A live website for patient, playful practice.',
+    challenge:'SayBuddo is built around a real tutor and a personal lesson, not a self-guided course library. The website needed to make that difference clear, help learners recognize the right level, and explain what happens after choosing a package—without making speaking practice feel intimidating.',
+    approach:'We organized SayBuddo’s page around the learner’s path: the promise to find the words, level-based lesson cards for beginner through advanced speakers, three simple steps, an introduction to one-to-one tutoring, and clear lesson packages. Buddo’s bright mascot and expressive wordmark give the brand warmth; concise package details show the practical next step.',
+    guidingIdea:'A patient tutor. A personal lesson. Progress that meets you where you are.',
+    brandNoteLabel:'THE SAYBUDDO APPROACH',
+    brandNoteTitle:'A real person to practice English with.',
+    brandNote:'SayBuddo’s promise depends on trust and room to try. We used the mascot, warm colors, and plain lesson explanations to make the brand playful without making the tutoring feel like a game or hiding the real offer: patient, one-to-one English practice.',
+    outcome:'SayBuddo’s live website presents the English tutoring offer, level-based lessons, the tutor-led format, and individual and monthly packages in one clear path. Visitors can understand how SayBuddo works before choosing a lesson option.',
+    collaboration:'A collaborative website build for SayBuddo’s one-to-one English tutoring service and playful learner-facing brand.',
+    closeLabel:'REAL CONVERSATION, ONE LESSON AT A TIME',
+    closeTitle:'Find your next English conversation.',
+    closeCopy:'SayBuddo makes English practice personal, patient, and playful. We can help another business explain its offer with that same kind of clarity and warmth.'
   }
 };
 
@@ -70,6 +130,8 @@ if(!project){
   const previous=projects[(index-1+projects.length)%projects.length];
   const next=projects[(index+1)%projects.length];
   document.title=`${project.name} Case Study | Schmutz Studio`;
+  const metaDescription=document.querySelector('meta[name="description"]');
+  if(metaDescription)metaDescription.content=`${project.name}: ${content.lede} ${content.brandLine||project.purpose}`;
   const visual=projectVisuals[project.id];
   const shot=visual.src;
   root.innerHTML=`
@@ -77,17 +139,17 @@ if(!project){
       <div class="case-study-breadcrumb"><a href="index.html#projects">Selected work</a><span>${escapeHtml(project.label)}</span></div>
       <p class="portfolio-eyebrow">${escapeHtml(project.kind)} · SCHMUTZ STUDIO</p>
       <h1>${escapeHtml(project.name)}</h1>
-      <p class="case-study-deck">${escapeHtml(content.challengeTitle)}</p>
-      <div class="case-study-overview"><p>${escapeHtml(content.lede)}</p><p>${escapeHtml(project.purpose)}</p></div>
+      <p class="case-study-deck">${escapeHtml(content.brandLine)}</p>
+      <div class="case-study-overview"><p>${escapeHtml(content.lede)}</p><p>${escapeHtml(content.caseGoal||project.purpose)}</p></div>
       <div class="case-study-meta"><div><span>CLIENT</span><p>${escapeHtml(project.client.split(' · ')[0])}</p></div><div><span>PROJECT TYPE</span><p>${escapeHtml(project.kind)}</p></div><div><span>STATUS</span><p>${escapeHtml(project.label)}</p></div></div>
     </section>
     <figure class="case-study-cover"><img src="${shot}" alt="${escapeHtml(visual.alt)}"><figcaption>${escapeHtml(project.client)} · ${escapeHtml(project.kind)}</figcaption></figure>
-    <section class="case-study-chapter-row" id="case-story"><div class="case-study-chapter-title"><p class="case-chapter-label">01 · THE CHALLENGE</p><h2>${escapeHtml(content.challengeTitle)}</h2></div><div class="case-study-chapter-copy"><p class="case-chapter-intro">${escapeHtml(project.purpose)}</p><p>${escapeHtml(content.challenge)}</p></div></section>
-    <section class="case-study-chapter-row case-study-dark-chapter"><div class="case-study-chapter-title"><p class="case-chapter-label">02 · THE RESPONSE</p><h2>${escapeHtml(content.approachTitle)}</h2></div><div class="case-study-chapter-copy"><p>${escapeHtml(content.approach)}</p><div class="case-study-highlight"><span>THE GUIDING IDEA</span><p>${escapeHtml(project.purpose)}</p></div></div></section>
-    <section class="case-study-brand-note"><p class="portfolio-eyebrow">BRAND &amp; WEBSITE, IN THE RIGHT PROPORTION</p><h2>A website should feel<br>like it belongs to <em>you.</em></h2><p>When a business already has an identity, the website should carry it forward with care. When it doesn’t, brand identity and visual direction can be developed alongside the site. The right scope depends on what the business actually needs; a rebrand is never a box to tick.</p></section>
+    <section class="case-study-chapter-row" id="case-story"><div class="case-study-chapter-title"><p class="case-chapter-label">01 · THE CHALLENGE</p><h2>${escapeHtml(content.challengeTitle)}</h2></div><div class="case-study-chapter-copy"><p>${escapeHtml(content.challenge)}</p></div></section>
+    <section class="case-study-chapter-row case-study-dark-chapter"><div class="case-study-chapter-title"><p class="case-chapter-label">02 · THE WEBSITE RESPONSE</p><h2>${escapeHtml(content.approachTitle)}</h2></div><div class="case-study-chapter-copy"><p>${escapeHtml(content.approach)}</p><div class="case-study-highlight"><span>THE BRAND IDEA</span><p>${escapeHtml(content.guidingIdea)}</p></div></div></section>
+    <section class="case-study-brand-note"><p class="portfolio-eyebrow">${escapeHtml(content.brandNoteLabel)}</p><h2>${escapeHtml(content.brandNoteTitle)}</h2><p>${escapeHtml(content.brandNote)}</p></section>
     <section class="case-study-outcome"><div><p class="case-chapter-label">03 · THE OUTCOME</p><h2>${escapeHtml(content.outcomeTitle)}</h2></div><p>${escapeHtml(content.outcome)}</p></section>
-    <section class="case-study-credits"><div><span>PROJECT TYPE</span><p>${escapeHtml(project.kind)}</p></div><div><span>STATUS</span><p>${escapeHtml(project.label)}</p></div><div><span>COLLABORATION</span><p>${escapeHtml(project.collaboration)}</p></div><div><span>STUDIO</span><p>Schmutz Studio</p></div></section>
-    <section class="case-study-live">${project.url?`<a href="${project.url}" target="_blank" rel="noopener noreferrer">Visit the live project</a>`:'<span>Project in progress</span>'}</section>
+    <section class="case-study-credits"><div><span>PROJECT TYPE</span><p>${escapeHtml(project.kind)}</p></div><div><span>STATUS</span><p>${escapeHtml(project.label)}</p></div><div><span>COLLABORATION</span><p>${escapeHtml(content.collaboration||project.collaboration)}</p></div><div><span>STUDIO</span><p>Schmutz Studio</p></div></section>
+    <section class="case-study-live">${project.url?`<a href="${project.url}" target="_blank" rel="noopener noreferrer">Visit ${escapeHtml(project.name)}</a>`:`<span>${escapeHtml(project.name)} website in progress</span>`}</section>
     <nav class="case-study-pagination" aria-label="Other case studies"><a href="case-study.html?project=${encodeURIComponent(previous.id)}"><span>PREVIOUS PROJECT</span><strong>${escapeHtml(previous.name)}</strong></a><a href="case-study.html?project=${encodeURIComponent(next.id)}"><span>NEXT PROJECT</span><strong>${escapeHtml(next.name)}</strong></a></nav>
-    <section class="case-study-close"><p class="portfolio-eyebrow">HAVE SOMETHING IN MIND?</p><h2>Let’s talk about<br><em>your project.</em></h2><a class="portfolio-button" href="contact.html">Start a conversation</a></section>`;
+    <section class="case-study-close"><p class="portfolio-eyebrow">${escapeHtml(content.closeLabel)}</p><h2>${escapeHtml(content.closeTitle)}</h2><p class="case-study-close-copy">${escapeHtml(content.closeCopy)}</p><a class="portfolio-button" href="contact.html">Start a website project</a></section>`;
 }
