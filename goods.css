@@ -33,14 +33,14 @@ input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="
 
 
 /* Match the Schmutz Studio footer used throughout the main site. */
-.ga-footer{padding:32px clamp(22px,5.2vw,76px) 24px;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,.75fr) minmax(0,.9fr) minmax(0,.7fr);gap:30px;border-top:1px solid var(--line);color:var(--paper)}
+.ga-footer{padding:32px clamp(22px,5.2vw,76px) 24px;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,.75fr) minmax(0,.9fr) minmax(0,.7fr) minmax(0,.65fr);gap:30px;border-top:1px solid var(--line);color:var(--paper)}
 .ga-footer-about{max-width:410px}
 .ga-footer-wordmark{display:block;width:min(100%,380px);margin:5px 0 28px;line-height:0}
 .ga-footer-wordmark img{display:block;width:100%;height:auto}
 .ga-footer-about>p{max-width:390px;color:var(--paper);font-size:13px;line-height:1.65}
 .ga-footer-about>p::first-line{font-family:Georgia,'Times New Roman',serif;color:var(--orange);font-size:17px;font-style:italic}
 .ga-footer .ga-kicker{color:var(--orange);font-size:10px;letter-spacing:.12em;margin-bottom:8px}
-.ga-footer>div>a{display:block;font-size:12px;margin:5px 0}
+.ga-footer>div>a,.ga-footer>nav>a{display:block;font-size:12px;margin:5px 0}
 .ga-footer small{grid-column:auto;border:0;padding:0;color:var(--paper);font-size:10px}
 @media(max-width:760px){.ga-footer{grid-template-columns:1fr 1fr;gap:28px 20px}.ga-footer-about{grid-column:1/-1}}
 @media(max-width:520px){.ga-footer{grid-template-columns:1fr}.ga-footer-about{grid-column:auto}}
