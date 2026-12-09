@@ -11,7 +11,7 @@ const story={
     brandLine:'Old-world log craft for homes that feel rooted, considered, and entirely your own.',
     challengeTitle:'Make Braun Log Homes\' craft clear before the first conversation.',
     approachTitle:'Explain the craft, then show it at work.',
-    outcomeTitle:'A website that makes Braun’s craft legible.',
+    outcomeTitle:'A website that makes Braun Log Homes\' craft legible.',
     challenge:'For a prospective homeowner, the difference between a Braun Log Home and a log kit home lives in construction details that can be hard to explain at a glance. Braun’s website needed to show why hand-cut joinery matters, explain the full range of work, and give each home’s setting room to speak.',
     approach:'We shaped the story from materials to method to finished work: how Steve Braun began, how the dovetail notch locks the walls as logs settle, what Steve Braun builds and restores, and where the projects stand. A close view of the joinery sits beside a plain-language explanation; selected homes show work from Montana to remote Alaska; the story of Steve and Karen Braun brings the people behind the craft into view; and a direct inquiry gives prospective homeowners a clear way to discuss a build with Braun Log Homes.',
     guidingIdea:'The difference is in the joinery: each corner is cut to fit the timber on site.',
