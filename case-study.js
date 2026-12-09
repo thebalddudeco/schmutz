@@ -9,7 +9,7 @@ const story={
     lede:'Since 1984, Braun Log Homes has built custom log homes in Livingston, Montana, with a promise grounded in old-world craft: “Built by hand. Made to last.”',
     caseGoal:'The website explains Braun Log Homes’ hand-built approach, custom construction services, and the craft behind its projects.',
     brandLine:'Old-world log craft for homes that feel rooted, considered, and entirely your own.',
-    challengeTitle:'Make Braun’s craft clear before the first conversation.',
+    challengeTitle:'Make Braun Log Homes\' craft clear before the first conversation.',
     approachTitle:'Explain the craft, then show it at work.',
     outcomeTitle:'A website that makes Braun’s craft legible.',
     challenge:'For a prospective homeowner, the difference between a Braun Log Home and a log kit home lives in construction details that can be hard to explain at a glance. Braun’s website needed to show why hand-cut joinery matters, explain the full range of work, and give each home’s setting room to speak.',
